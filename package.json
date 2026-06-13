@@ -1,0 +1,14 @@
+{
+  "name": "playwright-automation-framework",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A starter Playwright automation framework with TypeScript and page objects.",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.54.1"
+  }
+}
